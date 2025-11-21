@@ -1,7 +1,7 @@
 {
   "name": "obanganteng-backend",
   "version": "1.0.0",
-  "description": "Backend for Obanganteng app",
+  "description": "Backend API for Obanganteng data formatter",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
@@ -13,7 +13,7 @@
     "bcryptjs": "^2.4.3",
     "jsonwebtoken": "^9.0.2"
   },
-  "engines": {
-    "node": ">=14.0.0"
-  }
+  "keywords": ["backend", "api", "authentication"],
+  "author": "Obanganteng",
+  "license": "MIT"
 }
